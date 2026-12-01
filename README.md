@@ -2,6 +2,10 @@
 
 # SocksRoute
 
+<a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Dorflex-DD/SocksRoute-releases?label=vers%C3%A3o&amp;color=0B5CAD" alt="Versão estável / Stable release"></a>
+
+<p align="center"><a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><b>Baixar a versão estável / Download the latest release</b></a></p>
+
 **Cada programa, domínio ou rede sai pelo servidor que você escolher — sem configurar nada no programa.**
 SocksRoute é um cliente de roteamento para Windows: você cadastra seus servidores (Socks5, SSH ou HTTP), diz quais destinos saem por cada um, e liga. O resto continua saindo pela rede normal.
 
