@@ -1,108 +1,128 @@
-<p align="center"><img src="docs/imagens/principal.png" alt="SocksRoute" width="760"></p>
+<p align="center">
+  <img src="telas/3-visuais/01-hero-moderno-escuro.png" alt="SocksRoute — Visual Moderno Escuro" width="100%">
+</p>
 
-# SocksRoute
+<h1 align="center">SocksRoute</h1>
 
-<a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Dorflex-DD/SocksRoute-releases?label=vers%C3%A3o&amp;color=0B5CAD" alt="Versão estável / Stable release"></a>
+<p align="center">
+  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v2.0.0-0B5CAD" alt="Versão v2.0.0"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D4" alt="Windows 10 e 11 x64">
+  <img src="https://img.shields.io/badge/WinUI%203-.NET%2011%20Native%20AOT-512BD4" alt="WinUI 3 Native AOT">
+  <img src="https://img.shields.io/badge/Motor-Rust%20Nativo-B7410E" alt="Motor em Rust">
+  <img src="https://img.shields.io/badge/Visuais-Moderno%20%7C%20W7%20Normal%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 Visuais Integrados">
+  <img src="https://img.shields.io/badge/Atualiza%C3%A7%C3%A3o-ECDSA%20P--256-F28C28" alt="Assinatura ECDSA P-256">
+</p>
 
-<p align="center"><a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><b>Baixar a versão estável / Download the latest release</b></a></p>
+<p align="center">
+  <b>Roteamento inteligente de tráfego por programa, domínio ou rede no Windows (SOCKS5, SSH e HTTP) com motor nativo de alta performance e 3 visuais integrados.</b><br>
+  <sub><i>Smart Windows per-app, per-domain and per-subnet traffic router (SOCKS5, SSH and HTTP) with native high-performance engine and 3 integrated themes.</i></sub>
+</p>
 
-**Cada programa, domínio ou rede sai pelo servidor que você escolher — sem configurar nada no programa.**
-SocksRoute é um cliente de roteamento para Windows: você cadastra seus servidores (Socks5, SSH ou HTTP), diz quais destinos saem por cada um, e liga. O resto continua saindo pela rede normal.
+<p align="center">
+  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><b>⬇️ Baixar versão / Download</b></a> ·
+  <a href="#os-3-visuais-integrados-na-mesma-versão">3 Visuais</a> ·
+  <a href="#principais-funcionalidades">Funcionalidades</a> ·
+  <a href="#galeria-de-telas">Galeria</a> ·
+  <a href="#instalação-requisitos-e-segurança">Instalação</a> ·
+  <a href="#english">English</a>
+</p>
 
-*English version [below](#english).*
-
-> ⚠️ **Aviso:** aos finais de semana (sábado e domingo) qualquer acesso fica fechado.
-
-## O que ele faz
-
-| | |
-|---|---|
-| **Regras por destino** | Domínios, `*.domínios`, IPs e redes inteiras, cada um pela saída escolhida. Vale a primeira regra que combina. |
-| **Vários servidores** | Socks5, SSH e HTTP, mais as saídas locais da máquina. Modo Automático (pelas regras) ou um servidor só. |
-| **Por programa** | Um servidor pode valer só para os programas que você indicar. |
-| **TCP e UDP** | Com opção de bloquear QUIC para que o navegador use o caminho certo. |
-| **DNS** | Resolvido pelo servidor, pelo computador ou com nomes fixos, como no arquivo hosts. |
-| **Conexões ao vivo** | Veja o que está passando agora, por onde saiu e o que falhou, com registro. |
-| **Testar destino** | Digite um domínio ou IP e veja por onde ele sairia com as regras de agora. |
-| **Menu ao lado do relógio** | Liga, desliga e troca de servidor sem abrir a janela; a cor na frente do servidor mostra o estado. |
-| **Credenciais protegidas** | Usuário e senha guardados uma vez, protegidos, e escolhidos nos servidores. |
-| **Backup** | Importa e exporta servidores, credenciais e regras, com ou sem as senhas. |
-| **Do seu jeito** | Tema claro, escuro ou igual ao Windows, seis cores de destaque, português e inglês. |
-| **Atualização automática** | O app avisa e se atualiza sozinho, no portátil e no instalador. |
-
-## Telas
-
-### Servidores
-Todos os servidores numa lista: escolha qual usar, ligue ou desligue, e mude a ordem arrastando ou digitando o número.
-
-<p align="center"><img src="docs/imagens/servidores.png" alt="Servidores" width="640"></p>
-
-### Regras
-Cada destino com a sua saída. Cole várias de uma vez, com prévia antes de gravar.
-
-<p align="center"><img src="docs/imagens/regras.png" alt="Regras" width="600"> <img src="docs/imagens/colar-regras.png" alt="Colar regras" width="480"></p>
-
-### Conexões ao vivo
-
-<p align="center"><img src="docs/imagens/conexoes.png" alt="Conexões" width="620"></p>
-
-### Menu ao lado do relógio
-
-<p align="center"><img src="docs/imagens/menu-relogio.png" alt="Menu ao lado do relógio" width="460"></p>
-
-### Editar servidor, testar destino e aparência
-
-<p align="center"><img src="docs/imagens/editar-servidor.png" alt="Editar servidor" width="360"> <img src="docs/imagens/testar-destino.png" alt="Testar destino" width="300"></p>
-<p align="center"><img src="docs/imagens/configuracoes.png" alt="Configurações" width="460"></p>
-
-*As telas usam dados fictícios.*
-
-## Baixar
-
-- [Última versão: portátil (.zip) e instalador (.msi, português e inglês)](https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest)
-
-**Precisa estar instalado:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0) · Windows 10 ou 11, 64 bits.
-
-## Licença
-
-**Uso gratuito, somente com autorização por escrito do autor.**
-O pedido de autorização é feito por e-mail, como descrito nos Termos de Uso que acompanham o app.
-Empresas e órgãos precisam de autorização própria. Não pode modificar, copiar para outras pessoas nem vender.
-O uso sem autorização sujeita o infrator às sanções das Leis 9.609/98 e 9.610/98, incluindo multa e indenização.
-Os Termos de Uso completos e as licenças das bibliotecas de terceiros vão dentro do zip.
+> ⚠️ **Aviso:** aos finais de semana (sábado e domingo) o acesso público aos canais de atualização pode ficar fechado. / *Public access may be restricted on weekends.*
 
 ---
 
-<a name="english"></a>
-# SocksRoute (English)
+## Os 3 Visuais Integrados na Mesma Versão
 
-**Each program, domain or network goes out through the server you choose — with nothing to configure in the program.**
-SocksRoute is a routing client for Windows: add your servers (Socks5, SSH or HTTP), say which destinations go through each one, and turn it on. Everything else keeps using the normal network.
+Um **único executável portátil** trazendo os **3 visuais oficiais integrados**, com troca imediata e sem reiniciar em **Configurações → Aparência**:
 
-> ⚠️ **Notice:** on weekends (Saturday and Sunday) all access is closed.
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="telas/3-visuais/01-hero-moderno-escuro.png" alt="SocksRoute Moderno Escuro" width="100%"><br>
+      <b>Moderno (Fluent 2 / Carbon Pro — Escuro)</b><br>
+      <sub>Mica/Acrylic GPU · Paleta Azul Ardósia · Paleta de comandos <code>Ctrl+K</code></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="telas/3-visuais/02-moderno-claro.png" alt="SocksRoute Moderno Claro" width="100%"><br>
+      <b>Moderno (Fluent 2 / Carbon Pro — Claro)</b><br>
+      <sub>Alto contraste · Ícones vetoriais · Listas virtualizadas fluidas</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="telas/3-visuais/03-w7-normal.png" alt="SocksRoute Windows 7 Normal" width="100%"><br>
+      <b>Windows 7 Normal (Basic Oficial)</b><br>
+      <sub>Moldura azul-clara opaca fiel · Grupos clássicos · Botões 50/51%</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="telas/3-visuais/04-w7-classico.png" alt="SocksRoute Windows 7 Clássico" width="100%"><br>
+      <b>Windows 7 Clássico</b><br>
+      <sub>Relevo 3D tradicional · Barra azul-marinho · Zero bordas arredondadas</sub>
+    </td>
+  </tr>
+</table>
 
-## Features
+---
 
-- **Rules by destination** — domains, `*.domains`, IPs and whole networks, each through the chosen exit; the first matching rule wins.
-- **Several servers** — Socks5, SSH and HTTP, plus the machine's local exits; Automatic mode (by rules) or a single server.
-- **Per program** — a server can apply only to the programs you name.
-- **TCP and UDP** — with an option to block QUIC.
-- **DNS** — resolved by the server, by the computer, or with fixed names as in the hosts file.
-- **Live connections** — what is going through now, where it went out and what failed, with a log.
-- **Test destination** — type a domain or IP and see where it would go out with the current rules.
-- **Tray menu** — turn on or off and switch server without opening the window; a colored dot shows each server's state.
-- **Protected credentials**, **backup** (import/export, with or without passwords), light/dark themes, six accent colors, Portuguese and English, and **automatic updates**.
+## Principais Funcionalidades
 
-The screenshots above are in Portuguese and use fictitious data; the app also runs in English.
+| Recurso / Feature | O que oferece / What it provides |
+|---|---|
+| **Regras por domínio, IP e rede** | Defina exatamente quais domínios (*.empresa.local), IPs e sub-redes saem por cada servidor; o restante segue direto pela rede padrão.<br><sub>*Route specific domains, IPs and CIDR subnets through chosen servers while keeping normal traffic direct.*</sub> |
+| **Roteamento por programa (.exe)** | Associe um servidor ou regra exclusivamente aos aplicativos selecionados, sem configurar proxy manualmente dentro deles.<br><sub>*Bind routing rules to specific executables without per-app proxy configuration.*</sub> |
+| **TCP, UDP e controle de QUIC** | Suporte a TCP e UDP sobre SOCKS5/SSH/HTTP com opção de bloqueio de QUIC para garantir roteamento fiel nos navegadores.<br><sub>*TCP and UDP forwarding with optional QUIC blocking for reliable browser routing.*</sub> |
+| **DNS inteligente e Hosts locais** | Resolução via servidor remoto, DNS local ou entradas fixas integradas, além de ferramenta *Testar destino* em um clique.<br><sub>*Remote/local DNS resolution, custom hosts entries and instant route testing.*</sub> |
+| **Conexões ao vivo & Ícone do relógio** | Acompanhe em tempo real cada conexão ativa, troque o perfil pelo ícone da bandeja e pause/ative tudo sem fechar janelas.<br><sub>*Live connection inspector and quick tray menu controls.*</sub> |
+| **3 visuais na mesma versão** | Alterne ao vivo entre **Moderno (Fluent 2 Escuro/Claro)**, **Windows 7 Normal (Basic)** e **Windows 7 Clássico**, sem instalar nada extra.<br><sub>*Instant switching between **Modern Fluent 2 (Dark/Light)**, **Windows 7 Basic** and **Windows 7 Classic**.*</sub> |
+| **Ícone ao lado do relógio & Segurança** | Preferência sincronizada entre bandeja e *Configurações → Windows*, além de ação **Voltar à versão anterior** preservando seus dados e configurações.<br><sub>*System tray toggle, instant rollback preserving user data, and verified ECDSA P-256 updates.*</sub> |
 
-## Download
+---
 
-- [Latest version: portable (.zip) and installer (.msi)](https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest)
+## Galeria de Telas
 
-**Required:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0) · Windows 10 or 11, 64-bit.
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="telas/3-visuais/05-funcionalidade-1.png" alt="Cadastro e prioridade de servidores (SOCKS5, SSH e HTTP) / Servers management" width="100%"><br>
+      <sub><b>Cadastro e prioridade de servidores (SOCKS5, SSH e HTTP) / Servers management</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="telas/3-visuais/06-funcionalidade-2.png" alt="Regras por domínio, wildcard, IP/CIDR e executável / Domain, IP & app rules" width="100%"><br>
+      <sub><b>Regras por domínio, wildcard, IP/CIDR e executável / Domain, IP & app rules</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="telas/3-visuais/07-funcionalidade-3.png" alt="Monitor de conexões ao vivo e diagnóstico de rota / Live connections monitor" width="100%"><br>
+      <sub><b>Monitor de conexões ao vivo e diagnóstico de rota / Live connections monitor</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="telas/3-visuais/08-funcionalidade-4.png" alt="Paleta de comandos (Ctrl+K) e atalhos operacionais / Command Palette (Ctrl+K)" width="100%"><br>
+      <sub><b>Paleta de comandos (Ctrl+K) e atalhos operacionais / Command Palette (Ctrl+K)</b></sub>
+    </td>
+  </tr>
+</table>
 
-## License
+---
 
-**Free to use, only with written authorization from the author.** Request it by e-mail, as described in the Terms of Use shipped with the app. You may not modify, redistribute or sell it.
+## Instalação, Requisitos e Segurança
+
+- **Sistema:** Windows 10 ou Windows 11 (64 bits, x64).
+- **Portátil autossuficiente (.NET 11 Native AOT + Windows App SDK):** não exige instalar runtime .NET separado no computador. Basta extrair o pacote portátil .zip (ou instalar o .msi quando disponível) e executar.
+- **Atualizações verificadas criptograficamente:** cada lançamento publicado acompanha lista SHA256.txt assinada por **ECDSA P-256** (SHA256.txt.sig) — o aplicativo valida a assinatura antes de aplicar qualquer atualização ou voltar à versão anterior.
+- **Canais oficiais:** Canal principal no GitLab: [**fabioffg/SocksRoute**](https://gitlab.com/fabioffg/SocksRoute) · [Visão geral da suíte](https://github.com/Dorflex-DD) · [Perfil no GitLab](https://gitlab.com/fabioffg)
+
+---
+
+## English
+
+**SocksRoute (v2.0.0)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, shipping all **three official themes in the same portable executable** (**Modern Fluent 2 Dark/Light**, **Windows 7 Basic**, and **Windows 7 Classic**). No separate .NET runtime installation is required, and updates + rollback are verified via **ECDSA P-256** (SHA256.txt.sig).
+
+---
+
+### Uso e Licença / License & Access
+
+Aplicativo proprietário. Uso permitido somente mediante autorização por escrito do autor.
+Para solicitar acesso ou autorização, envie um e-mail para **fabio.s91@icloud.com** informando **$title** no assunto.
 
 © 2024-2026 Fabio Fernando Giacomelli. Todos os direitos reservados.
