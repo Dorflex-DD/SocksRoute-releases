@@ -5,7 +5,7 @@
 <h1 align="center">SocksRoute</h1>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v2.0.0-0B5CAD" alt="Versão v2.0.0"></a>
+  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v2.0.1-0B5CAD" alt="Versão v2.0.1"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D4" alt="Windows 10 e 11 x64">
   <img src="https://img.shields.io/badge/WinUI%203-.NET%2011%20Native%20AOT-512BD4" alt="WinUI 3 Native AOT">
   <img src="https://img.shields.io/badge/Motor-Rust%20Nativo-B7410E" alt="Motor em Rust">
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><b>⬇️ Baixar versão / Download (v2.0.0)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><b>⬇️ Baixar versão / Download (v2.0.1)</b></a> ·
   <a href="#os-3-visuais-integrados-na-mesma-versão">3 Visuais</a> ·
   <a href="#principais-funcionalidades">Funcionalidades</a> ·
   <a href="#galeria-de-telas">Galeria</a> ·
@@ -127,7 +127,7 @@ Um **único executável portátil e instalador (.msi)** trazendo os **3 visuais 
 
 ## English
 
-**SocksRoute (v2.0.0)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, featuring the live **"Seu Tráfego"** routing diagram and shipping all **three official themes in the same executable** (**Modern Fluent 2 Dark/Light**, **Windows 7 Basic**, and **Windows 7 Classic**). Available as a self-contained portable .zip and .msi installer with no separate .NET runtime needed, and updates + rollback verified via **ECDSA P-256** (SHA256.txt.sig).
+**SocksRoute (v2.0.1)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, featuring the live **"Seu Tráfego"** routing diagram and shipping all **three official themes in the same executable** (**Modern Fluent 2 Dark/Light**, **Windows 7 Basic**, and **Windows 7 Classic**). Available as a self-contained portable .zip and .msi installer with no separate .NET runtime needed, and updates + rollback verified via **ECDSA P-256** (SHA256.txt.sig).
 
 ---
 
