@@ -5,7 +5,7 @@
 <h1 align="center">SocksRoute</h1>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v2.0.7-0B5CAD" alt="Versão v2.0.7"></a>
+  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v2.0.8-0B5CAD" alt="Versão v2.0.8"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D4" alt="Windows 10 e 11 x64">
   <img src="https://img.shields.io/badge/WinUI%203-.NET%2011%20Native%20AOT-512BD4" alt="WinUI 3 Native AOT">
   <img src="https://img.shields.io/badge/Motor-Rust%20Nativo-B7410E" alt="Motor em Rust">
@@ -31,9 +31,9 @@
 
 ---
 
-## Novidades da versão 2.0.7
+## Novidades da versão 2.0.8
 
-A Visão geral mostra o percurso do tráfego ao abrir. Acompanhe o computador, as saídas configuradas e os destinos de cada rota logo acima das conexões recentes. Selecione uma saída no desenho para consultar os detalhes.
+A cópia portátil pode voltar à versão anterior sem serviço instalado e preserva a pasta `Dados`. A reversão também funciona quando arquivos temporários da última atualização ainda estão abertos. O instalador aguarda o Windows confirmar a inicialização do serviço.
 
 ## Os 3 Visuais Integrados na Mesma Versão
 
@@ -111,7 +111,7 @@ Um **único executável portátil** trazendo os **3 visuais oficiais integrados*
 
 ## Instalação, Requisitos e Segurança
 
-Para atualizar, abra **Configurações → Atualizações**. Se a v2.0.6 instalada informar que o serviço está sem dono e bloquear a atualização, feche o SocksRoute e execute o instalador MSI v2.0.7 sobre a instalação existente. Mantenha a pasta `Dados` no lugar.
+Para atualizar, abra **Configurações → Atualizações**. Na v2.0.1, **Abrir página de lançamentos** leva aos downloads. Se usa a portátil, saia do aplicativo, guarde uma cópia da pasta atual e extraia o conteúdo da pasta `SocksRoute` do ZIP onde já está o `SocksRoute.exe`, preservando a pasta `Dados`. Se usa a instalação MSI, execute o instalador do idioma desejado sobre a instalação existente. Se a v2.0.6 instalada informar que o serviço está sem dono e bloquear a atualização, feche o SocksRoute e execute o instalador MSI v2.0.8 sobre a instalação existente. Mantenha a pasta `Dados` no lugar.
 
 - **Sistema:** Windows 10 ou Windows 11 (64 bits, x64).
 - **Portátil autossuficiente (.NET 11 Native AOT + Windows App SDK):** não exige instalar runtime .NET separado no computador. Basta extrair o pacote portátil .zip (ou instalar o .msi quando disponível) e executar.
@@ -122,7 +122,7 @@ Para atualizar, abra **Configurações → Atualizações**. Se a v2.0.6 instala
 
 ## English
 
-**SocksRoute (v2.0.7)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, shipping all **three official themes in the same portable executable** (**Modern Fluent 2 Dark/Light**, **Windows 7 Basic**, and **Windows 7 Classic**). No separate .NET runtime installation is required, and updates + rollback are verified via **ECDSA P-256** (SHA256.txt.sig).
+**SocksRoute (v2.0.8)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, shipping all **three official themes in the same portable executable** (**Modern Fluent 2 Dark/Light**, **Windows 7 Basic**, and **Windows 7 Classic**). No separate .NET runtime installation is required, and updates + rollback are verified via **ECDSA P-256** (SHA256.txt.sig).
 
 ---
 
