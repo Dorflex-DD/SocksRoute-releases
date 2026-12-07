@@ -5,7 +5,7 @@
 <h1 align="center">SocksRoute</h1>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v2.0.4-0B5CAD" alt="Versão v2.0.4"></a>
+  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v2.0.7-0B5CAD" alt="Versão v2.0.7"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D4" alt="Windows 10 e 11 x64">
   <img src="https://img.shields.io/badge/WinUI%203-.NET%2011%20Native%20AOT-512BD4" alt="WinUI 3 Native AOT">
   <img src="https://img.shields.io/badge/Motor-Rust%20Nativo-B7410E" alt="Motor em Rust">
@@ -30,6 +30,10 @@
 > ⚠️ **Aviso:** aos finais de semana (sábado e domingo) o acesso público aos canais de atualização pode ficar fechado. / *Public access may be restricted on weekends.*
 
 ---
+
+## Novidades da versão 2.0.7
+
+A Visão geral mostra o percurso do tráfego ao abrir. Acompanhe o computador, as saídas configuradas e os destinos de cada rota logo acima das conexões recentes. Selecione uma saída no desenho para consultar os detalhes.
 
 ## Os 3 Visuais Integrados na Mesma Versão
 
@@ -116,7 +120,7 @@ Um **único executável portátil** trazendo os **3 visuais oficiais integrados*
 
 ## English
 
-**SocksRoute (v2.0.4)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, shipping all **three official themes in the same portable executable** (**Modern Fluent 2 Dark/Light**, **Windows 7 Basic**, and **Windows 7 Classic**). No separate .NET runtime installation is required, and updates + rollback are verified via **ECDSA P-256** (SHA256.txt.sig).
+**SocksRoute (v2.0.7)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, shipping all **three official themes in the same portable executable** (**Modern Fluent 2 Dark/Light**, **Windows 7 Basic**, and **Windows 7 Classic**). No separate .NET runtime installation is required, and updates + rollback are verified via **ECDSA P-256** (SHA256.txt.sig).
 
 ---
 
