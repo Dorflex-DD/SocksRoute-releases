@@ -111,6 +111,8 @@ Um **único executável portátil** trazendo os **3 visuais oficiais integrados*
 
 ## Instalação, Requisitos e Segurança
 
+Para atualizar, abra **Configurações → Atualizações**. Se a v2.0.6 instalada informar que o serviço está sem dono e bloquear a atualização, feche o SocksRoute e execute o instalador MSI v2.0.7 sobre a instalação existente. Mantenha a pasta `Dados` no lugar.
+
 - **Sistema:** Windows 10 ou Windows 11 (64 bits, x64).
 - **Portátil autossuficiente (.NET 11 Native AOT + Windows App SDK):** não exige instalar runtime .NET separado no computador. Basta extrair o pacote portátil .zip (ou instalar o .msi quando disponível) e executar.
 - **Atualizações verificadas criptograficamente:** cada lançamento publicado acompanha lista SHA256.txt assinada por **ECDSA P-256** (SHA256.txt.sig) — o aplicativo valida a assinatura antes de aplicar qualquer atualização ou voltar à versão anterior.
