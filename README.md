@@ -5,7 +5,7 @@
 <h1 align="center">SocksRoute</h1>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/tag/v3.1.2"><img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.2-0B5CAD" alt="Versão 3.1.2"></a>
+  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.22/SocksRoute_v3.1.22_executavel_sem-runtime.zip"><img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.22-0B5CAD" alt="Versão 3.1.22"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D4" alt="Windows 10 e 11 x64">
   <img src="https://img.shields.io/badge/Visuais-Windows%2011%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/Idiomas-Portugu%C3%AAs%20%7C%20English-6E40C9" alt="Português e English">
@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/tag/v3.1.2"><b>⬇️ Baixar a v3.1.2 / Download</b></a> ·
-  <a href="#novidades-da-v312">Novidades</a> ·
+  <a href="https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.22/SocksRoute_v3.1.22_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.22 / Download</b></a> ·
+  <a href="#novidades-da-v3122">Novidades</a> ·
   <a href="#três-visuais-no-mesmo-app">3 visuais</a> ·
   <a href="#o-que-ele-faz">Funcionalidades</a> ·
   <a href="#telas">Telas</a> ·
@@ -32,11 +32,11 @@ SocksRoute é um cliente de roteamento para Windows: você cadastra seus servido
 
 ---
 
-## Novidades da v3.1.2
+## Novidades da v3.1.22
 
-- **Mais rápido:** o app abre em cerca de 2 segundos (antes 3,5 s) e as Configurações abrem em cerca da metade do tempo.
-- **Redimensionar ficou fluido em máquinas virtuais:** arrastar a borda das janelas não treme mais — cada passo caiu de 160 ms para menos de 30 ms.
-- **Menu ao lado do relógio** abre mais rápido.
+- Se um arquivo antigo estiver em uso, o SocksRoute tenta removê-lo na próxima abertura. A limpeza preserva os dados e as DLLs de terceiros.
+- Se a troca da cópia de segurança for interrompida, o app preserva a reserva e o ZIP usados para voltar à versão anterior.
+- Se a restauração falhar na segunda pasta, o app desfaz as alterações na primeira.
 
 <details>
 <summary><b>Versões 3.1.0 e 3.1.1</b></summary>
@@ -136,10 +136,10 @@ Troque na hora em **Configurações → Aparência**, sem reiniciar. Quem atuali
 
 ## Baixar e instalar
 
-- **[SocksRoute v3.1.2 — portátil (.zip)](https://github.com/Dorflex-DD/SocksRoute-releases/releases/tag/v3.1.2)**
+- **[SocksRoute v3.1.22 — portátil (.zip)](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.22/SocksRoute_v3.1.22_executavel_sem-runtime.zip)**
 - **Precisa estar instalado:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0) · Windows 10 ou 11, 64 bits.
-- **Portátil:** extraia o zip e abra o `SocksRoute.exe`. Seus dados ficam na pasta `Dados`, ao lado do programa.
-- **Já usa o SocksRoute?** O app avisa a versão nova e se atualiza sozinho, mantendo seus servidores, regras e credenciais. Para atualizar à mão, feche o app e extraia o zip novo por cima, sem apagar a pasta `Dados`.
+- **Portátil:** extraia o zip e abra o `socksroute.exe`. Seus dados ficam na pasta `dados`, ao lado do programa.
+- **Já usa o SocksRoute?** Use a atualização pelo próprio app para guardar a versão anterior e manter seus servidores, regras e credenciais.
 - **Canais oficiais:** [GitHub — SocksRoute-releases](https://github.com/Dorflex-DD/SocksRoute-releases) · [GitLab — fabioffg/SocksRoute](https://gitlab.com/fabioffg/SocksRoute). Cada versão traz `SHA256.txt` com assinatura digital (`SHA256.txt.sig`), conferida pelo app antes de atualizar.
 
 ---
@@ -147,9 +147,9 @@ Troque na hora em **Configurações → Aparência**, sem reiniciar. Quem atuali
 <a name="english"></a>
 ## English
 
-**SocksRoute v3.1.2** is a routing client for **Windows 10 / 11 (x64)**: add your servers (Socks5, SSH or HTTP), say which destinations go through each one, and turn it on. Everything else keeps using the normal network.
+**SocksRoute v3.1.22** is a routing client for **Windows 10 / 11 (x64)**: add your servers (Socks5, SSH or HTTP), say which destinations go through each one, and turn it on. Everything else keeps using the normal network.
 
-**New in 3.1.2:** faster startup (about 2 s, was 3.5 s) and Settings in about half the time; resizing windows is smooth on virtual machines (no more shaking); the tray menu opens faster.
+**New in 3.1.22** — SocksRoute retries cleanup of locked files at the next startup and preserves your data and the backup needed to restore the previous version.
 
 - **Rules by destination** — domains, `*.domains`, IPs and whole networks, each through the chosen exit; the first matching rule wins.
 - **Several servers** — Socks5, SSH and HTTP, plus the machine's local exits; Automatic mode (by rules) or a single server.
@@ -158,7 +158,7 @@ Troque na hora em **Configurações → Aparência**, sem reiniciar. Quem atuali
 - **Protected credentials**, **backup** with preview and undo, **three looks** (Windows 11 light/dark, Windows 7 Basic, Windows Classic), Portuguese and English.
 - **Verified updates** — the app checks the package's digital signature before updating and can roll back to the previous version.
 
-**Download:** [portable .zip](https://github.com/Dorflex-DD/SocksRoute-releases/releases/tag/v3.1.2) · **Requires:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0). The screenshots are in Portuguese and use fictitious data; the app also runs in English.
+**Download:** [portable .zip](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.22/SocksRoute_v3.1.22_executavel_sem-runtime.zip) · **Requires:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0). The screenshots are in Portuguese and use fictitious data; the app also runs in English.
 
 ---
 
