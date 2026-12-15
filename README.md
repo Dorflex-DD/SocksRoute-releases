@@ -34,8 +34,8 @@ Cadastre seus servidores SOCKS5, SSH ou HTTP, escolha os destinos e ative o rote
 
 ## Novidades da v3.1.23
 
-- A busca por novas versões roda em segundo plano. Para atualizar, abra **Configurações → Atualizações** e clique uma vez em **Baixar e instalar**.
-- O SocksRoute reinicia e confere a versão do serviço desta instalação. Se o serviço ainda estiver na versão antiga, o app solicita o reinício dele.
+- A busca por novas versões roda em segundo plano. Em **Configurações → Atualizações**, clique em **Verificar atualização**. Se houver uma versão nova, clique uma vez em **Baixar e instalar**.
+- Ao reabrir, o SocksRoute confere a versão do serviço desta instalação. Se o serviço ainda estiver na versão anterior, o app pede que ele reinicie.
 - Quem está na v3.1.22 ou em uma versão anterior ainda pode ver a confirmação antiga ao instalar esta versão.
 
 <details>
@@ -139,8 +139,8 @@ Troque na hora em **Configurações → Aparência**, sem reiniciar. Quem atuali
 - **[SocksRoute v3.1.23 — portátil (.zip)](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.23/SocksRoute_v3.1.23_executavel_sem-runtime.zip)**
 - **Precisa estar instalado:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0) · Windows 10 ou 11, 64 bits.
 - **Primeira instalação** — Extraia o ZIP em uma pasta vazia e abra `socksroute.exe`. A pasta `dados` fica ao lado do programa.
-- **Já usa o SocksRoute?** Use a atualização pelo próprio app para guardar a versão anterior e manter seus servidores, regras e credenciais.
-- **Canais oficiais:** [GitHub — versões](https://github.com/Dorflex-DD/SocksRoute-releases/releases) · [GitLab — baixar ZIP](https://gitlab.com/api/v4/projects/87959989/packages/generic/SocksRoute/3.1.23/SocksRoute_v3.1.23_executavel_sem-runtime.zip). Cada versão traz `SHA256.txt` com assinatura digital (`SHA256.txt.sig`), conferida pelo app antes de atualizar.
+- **Já usa o SocksRoute?** Atualize pelo próprio app para manter servidores, regras e credenciais. O app verifica a assinatura do pacote e guarda a versão anterior.
+- **Arquivos da v3.1.23** · [GitHub](https://github.com/Dorflex-DD/SocksRoute-releases/releases/tag/v3.1.23) · [GitLab](https://gitlab.com/fabioffg/SocksRoute/-/releases/v3.1.23) · [SHA-256](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.23/SHA256.txt) · [Assinatura](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.23/SHA256.txt.sig) · [Histórico](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.23/CHANGELOG.txt)
 
 ---
 
@@ -149,7 +149,7 @@ Troque na hora em **Configurações → Aparência**, sem reiniciar. Quem atuali
 
 **SocksRoute v3.1.23** is a routing client for **Windows 10 / 11 (x64)**: add your SOCKS5, SSH or HTTP servers, choose which destinations use each server and enable routing. Other traffic stays on your usual connection.
 
-**New in 3.1.23** — SocksRoute checks for updates in the background. Open **Settings → Updates** and click **Download and install** once. After restarting, SocksRoute checks its service version and requests a restart if the service is still running the older version. When upgrading from v3.1.22 or earlier, you may still see the previous confirmation prompt.
+**New in 3.1.23** — SocksRoute checks for updates in the background. Check for updates under **Settings → Updates**. When a new version is available, click **Download and install** once. After restarting, SocksRoute checks its service version and requests a restart if the service is still running the older version. When upgrading from v3.1.22 or earlier, you may still see the previous confirmation prompt.
 
 - **Rules by destination** — domains, `*.domains`, IPs and whole networks, each through the chosen exit; the first matching rule wins.
 - **Several servers** — SOCKS5, SSH and HTTP, plus the machine's local exits; Automatic mode (by rules) or a single server.
@@ -159,6 +159,8 @@ Troque na hora em **Configurações → Aparência**, sem reiniciar. Quem atuali
 - **Verified updates** — the app checks the package's digital signature before updating and can roll back to the previous version.
 
 **Download** · [Portable ZIP](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.23/SocksRoute_v3.1.23_executavel_sem-runtime.zip) · **Requires:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0). Extract the ZIP into an empty folder and open `socksroute.exe`. The screenshots use sample data. The app supports English and Portuguese.
+
+**Release files** · [GitHub](https://github.com/Dorflex-DD/SocksRoute-releases/releases/tag/v3.1.23) · [GitLab](https://gitlab.com/fabioffg/SocksRoute/-/releases/v3.1.23) · [SHA-256](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.23/SHA256.txt) · [Signature](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.23/SHA256.txt.sig)
 
 ---
 
