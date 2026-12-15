@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <b>Cada programa, domínio ou rede sai pelo servidor que você escolher — sem configurar nada no programa.</b><br>
-  <sub><i>Each program, domain or network goes out through the server you choose — with nothing to configure in the program.</i></sub>
+  <b>Escolha qual servidor usar para cada programa, domínio ou rede no Windows.</b><br>
+  <sub><i>Choose which server each Windows app, domain or network uses.</i></sub>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 > ⚠️ **Aviso:** aos finais de semana (sábado e domingo) o acesso aos canais de atualização pode ficar fechado. / *Update channels may be closed on weekends.*
 
-SocksRoute é um cliente de roteamento para Windows: você cadastra seus servidores (Socks5, SSH ou HTTP), diz quais destinos saem por cada um e liga. O resto continua saindo pela rede normal.
+Cadastre seus servidores SOCKS5, SSH ou HTTP, escolha os destinos e ative o roteamento. O restante do tráfego continua pela conexão normal.
 
 ---
 
@@ -85,7 +85,7 @@ Troque na hora em **Configurações → Aparência**, sem reiniciar. Quem atuali
 | | |
 |---|---|
 | **Regras por destino** | Domínios, `*.domínios`, IPs e redes inteiras, cada um pela saída escolhida. Vale a primeira regra que combina. |
-| **Vários servidores** | Socks5, SSH e HTTP, mais as saídas locais da máquina. Modo Automático (pelas regras) ou um servidor só. |
+| **Vários servidores** | SOCKS5, SSH e HTTP, mais as saídas locais da máquina. Modo Automático (pelas regras) ou um servidor só. |
 | **Por programa** | Um servidor pode valer só para os programas que você indicar. |
 | **TCP e UDP** | Com opção de bloquear QUIC para o navegador usar o caminho certo. |
 | **DNS** | Resolvido pelo servidor, pelo computador ou com nomes fixos, como no arquivo hosts. |
@@ -94,7 +94,7 @@ Troque na hora em **Configurações → Aparência**, sem reiniciar. Quem atuali
 | **Menu ao lado do relógio** | Liga, desliga e troca a saída sem abrir a janela; a cor na frente do servidor mostra o estado. |
 | **Credenciais protegidas** | Usuário e senha guardados uma vez, protegidos, e escolhidos nos servidores. |
 | **Backup** | Escolha o que exportar (com ou sem senhas), confira antes de importar e desfaça a importação se precisar. |
-| **Atualização verificada** | O app mostra novas versões em Configurações, confere a assinatura digital do pacote antes de instalar e permite voltar à versão anterior. |
+| **Atualização verificada** | O app verifica a assinatura digital antes de instalar e permite voltar à versão anterior. |
 
 ---
 
@@ -108,7 +108,7 @@ Troque na hora em **Configurações → Aparência**, sem reiniciar. Quem atuali
     </td>
     <td width="50%" align="center">
       <img src="docs/imagens/06-editar-servidor.png" alt="Editar servidor" width="80%"><br>
-      <sub><b>Servidor</b> — Socks5, SSH ou HTTP, destinos e programas</sub>
+      <sub><b>Servidor</b> — SOCKS5, SSH ou HTTP, destinos e programas</sub>
     </td>
   </tr>
   <tr>
@@ -138,27 +138,27 @@ Troque na hora em **Configurações → Aparência**, sem reiniciar. Quem atuali
 
 - **[SocksRoute v3.1.23 — portátil (.zip)](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.23/SocksRoute_v3.1.23_executavel_sem-runtime.zip)**
 - **Precisa estar instalado:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0) · Windows 10 ou 11, 64 bits.
-- **Portátil:** extraia o zip e abra o `socksroute.exe`. Seus dados ficam na pasta `dados`, ao lado do programa.
+- **Primeira instalação** — Extraia o ZIP em uma pasta vazia e abra `socksroute.exe`. A pasta `dados` fica ao lado do programa.
 - **Já usa o SocksRoute?** Use a atualização pelo próprio app para guardar a versão anterior e manter seus servidores, regras e credenciais.
-- **Canais oficiais:** [GitHub — SocksRoute-releases](https://github.com/Dorflex-DD/SocksRoute-releases) · [GitLab — fabioffg/SocksRoute](https://gitlab.com/fabioffg/SocksRoute). Cada versão traz `SHA256.txt` com assinatura digital (`SHA256.txt.sig`), conferida pelo app antes de atualizar.
+- **Canais oficiais:** [GitHub — versões](https://github.com/Dorflex-DD/SocksRoute-releases/releases) · [GitLab — baixar ZIP](https://gitlab.com/api/v4/projects/87959989/packages/generic/SocksRoute/3.1.23/SocksRoute_v3.1.23_executavel_sem-runtime.zip). Cada versão traz `SHA256.txt` com assinatura digital (`SHA256.txt.sig`), conferida pelo app antes de atualizar.
 
 ---
 
 <a name="english"></a>
 ## English
 
-**SocksRoute v3.1.23** is a routing client for **Windows 10 / 11 (x64)**: add your servers (Socks5, SSH or HTTP), say which destinations go through each one, and turn it on. Everything else keeps using the normal network.
+**SocksRoute v3.1.23** is a routing client for **Windows 10 / 11 (x64)**: add your SOCKS5, SSH or HTTP servers, choose which destinations use each server and enable routing. Other traffic stays on your usual connection.
 
 **New in 3.1.23** — SocksRoute checks for updates in the background. Open **Settings → Updates** and click **Download and install** once. After restarting, SocksRoute checks its service version and requests a restart if the service is still running the older version. When upgrading from v3.1.22 or earlier, you may still see the previous confirmation prompt.
 
 - **Rules by destination** — domains, `*.domains`, IPs and whole networks, each through the chosen exit; the first matching rule wins.
-- **Several servers** — Socks5, SSH and HTTP, plus the machine's local exits; Automatic mode (by rules) or a single server.
+- **Several servers** — SOCKS5, SSH and HTTP, plus the machine's local exits; Automatic mode (by rules) or a single server.
 - **Per program**, **TCP and UDP** (with optional QUIC blocking), **DNS** by server, computer or fixed names.
 - **Live traffic view**, connections and log, **Test destination**, and a **tray menu** to switch exits without opening the window.
 - **Protected credentials**, **backup** with preview and undo, **three looks** (Windows 11 light/dark, Windows 7 Basic, Windows Classic), Portuguese and English.
 - **Verified updates** — the app checks the package's digital signature before updating and can roll back to the previous version.
 
-**Download:** [portable .zip](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.23/SocksRoute_v3.1.23_executavel_sem-runtime.zip) · **Requires:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0). The screenshots are in Portuguese and use fictitious data; the app also runs in English.
+**Download** · [Portable ZIP](https://github.com/Dorflex-DD/SocksRoute-releases/releases/download/v3.1.23/SocksRoute_v3.1.23_executavel_sem-runtime.zip) · **Requires:** [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0). Extract the ZIP into an empty folder and open `socksroute.exe`. The screenshots use sample data. The app supports English and Portuguese.
 
 ---
 
